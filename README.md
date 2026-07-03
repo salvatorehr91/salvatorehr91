@@ -1,9 +1,22 @@
-# 👋 Hola, soy Salvador Hernández Román
+# ☁️ Salvador Hernández Román
 
-### 🚀 Desarrollador de Software | Jiutepec, Morelos
+### 🚀 Desarrollador de Software
 
-Soy **Ingeniero en Sistemas Computacionales** con más de **6 años de experiencia** en desarrollo de software, especializado en **.NET, SQL Server y servicios web**.  
+**Ingeniero en Sistemas Computacionales** con más de **6 años de experiencia** en desarrollo de software, especializado en **.NET, SQL Server y servicios web**.  
 Me apasiona crear soluciones escalables, integrar **microservicios** y aplicar **metodologías ágiles (SCRUM)** para impulsar proyectos tecnológicos de alto impacto.
+
+---
+
+## ⚙️ DevOps & Automatización
+### 🐳 Flujo de Despliegue de Contenedores (Docker/Jenkins + GitHub + OpenShift)
+
+Pipeline completo:
+
+ ✔ Build automático
+ ✔ Deploy continuo
+ ✔ Integración con contenedores
+
+🔗 https://github.com/salvatorehr91/Flujo-de-Arquitectura-CI-CD
 
 ---
 
@@ -14,7 +27,7 @@ Me apasiona crear soluciones escalables, integrar **microservicios** y aplicar *
 
 ---
 
-## 🛠️ Habilidades Técnicas
+## 🛠 Skills Técnicos
 - **Lenguajes & Frameworks:** C# .NET, Java, VB .NET, PHP, HTML5, CSS3, MVC, WPF (MVVM)  
 - **Bases de Datos:** SQL Server, Oracle, MySQL, NoSQL  
 - **Servicios & Arquitectura:** REST, SOAP, Microservicios, APIGee, OpenShift, Harness, TeamCity  
@@ -35,20 +48,6 @@ Me apasiona crear soluciones escalables, integrar **microservicios** y aplicar *
 
 - **ITOS Informática – Desarrollador (2017)**  
   Aplicaciones web con PHP, CSS3, jQuery, manejo de MySQL, frameworks Laravel y WordPress.
-
----
-
-## 🎓 Formación Académica
-**Ingeniería en Sistemas Computacionales**  
-Universidad Internacional (UNINTER), Cuernavaca, Morelos | 2010 – 2015  
-
-Idiomas: Inglés Intermedio  
-
----
-
-## 📊 Estadísticas de GitHub
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=salvatorehr91&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=salvatorehr91&layout=compact&theme=radical)
 
 ---
 
