@@ -7,6 +7,20 @@ Me apasiona crear soluciones escalables, integrar **microservicios** y aplicar *
 
 ---
 
+## ☁️ Proyecto — Arquitectura de API con ASP.NET Core y SQL Server
+### 📌 Descripción
+
+Diseño e implementación de un API que permite gestionar registros de personas en una base de datos SQL Server mediante operaciones CRUD. Está desarrollado en ASP.NET Core y expone endpoints RESTful para interactuar con los datos.
+
+La solución contempla:
+
+* Entpoints Disponibles
+* Modelo de Datos
+* Ejemplos de Peticiones (POST-GET-PUT-DELETE)
+* Configuración 
+
+---
+
 ## ⚙️ DevOps & Automatización
 ### 🐳 Flujo de Despliegue de Contenedores (Docker/Jenkins + GitHub + OpenShift)
 
