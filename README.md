@@ -36,13 +36,6 @@ Pipeline completo:
 
 ---
 
-## 🌐 Conéctate conmigo
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/salvadorhero/)  
-[![GitHub](https://img.shields.io/badge/GitHub-salvatorehr91-black?style=flat&logo=github)](https://github.com/salvatorehr91)  
-[![Portfolio](https://img.shields.io/badge/Portafolio-Web-lightgrey?style=flat&logo=wordpress)](https://salvatorehr.wordpress.com)
-
----
-
 ## 🛠 Skills Técnicos
 - **Lenguajes & Frameworks:** C# .NET, Java, VB .NET, PHP, HTML5, CSS3, MVC, WPF (MVVM)  
 - **Bases de Datos:** SQL Server, Oracle, MySQL, NoSQL  
@@ -64,6 +57,13 @@ Pipeline completo:
 
 - **ITOS Informática – Desarrollador (2017)**  
   Aplicaciones web con PHP, CSS3, jQuery, manejo de MySQL, frameworks Laravel y WordPress.
+
+---
+
+## 🌐 Conéctate conmigo
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/salvadorhero/)  
+[![GitHub](https://img.shields.io/badge/GitHub-salvatorehr91-black?style=flat&logo=github)](https://github.com/salvatorehr91)  
+[![Portfolio](https://img.shields.io/badge/Portafolio-Web-lightgrey?style=flat&logo=wordpress)](https://salvatorehr.wordpress.com)
 
 ---
 
